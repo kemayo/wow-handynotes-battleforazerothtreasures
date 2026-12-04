@@ -1,5 +1,12 @@
 # Changelog
 
+## Changed in v47
+
+* Updated for 12.1.7
+* Bring in systems improvements from [my Midnight plugin](https://www.curseforge.com/wow/addons/handynotes-midnight-treasures), notably:
+    * Avoid a secret error when checking for vehicle status
+    * Don't duplicate some tooltip lines when showing certain types of related point
+
 ## Changed in v46
 
 * Uldum / Vale: fix some loot not showing during assaults
