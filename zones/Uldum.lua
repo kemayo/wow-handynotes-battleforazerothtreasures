@@ -40,24 +40,25 @@ local aqirWeapons = {
 
 -- N'Zoth Assault
 ns.RegisterPoints(1527, { -- Uldum
-    [46407320] = { -- Falconer Amenophis
-        quest=57662, npc=158491,
+    [46307350] = { -- Falconer Amenophis
+        quest=57662, npc=158491, vignette=3872,
         -- routes={{44407820,46407320,51806880}},
     },
-    [47407720] = {quest=57664, npc=158528,}, -- High Guard Reshef
-    [49208260] = {quest=57688, npc=158636, loot={{169303, toy=true}}, note="Up on the floating platform"}, -- The Grand Executor
-    [49403840] = {quest=57672, npc=158594,}, -- Doomsayer Vathiris
-    [57403740] = {quest=58333, npc=161033,}, -- Shadowmaw
-    [53205020] = {quest=57680, npc=158633, loot={175142, {175140, toy=true}}}, -- Gaze of N'Zoth
-    [54604300] = {quest=57675, npc=158597,}, -- High Executor Yothrim
-    [58408220] = {quest=57432, npc=156654,}, -- Shol'thoss the Doomspeaker
+    [47517716] = {quest=57664, npc=158528, vignette=3875}, -- High Guard Reshef
+    [49338234] = {quest=57688, npc=158636, loot={{169303, toy=true}}, vignette=3893, note="Up on the floating platform"}, -- The Grand Executor
+    [49363822] = {quest=57672, npc=158594, vignette=3881}, -- Doomsayer Vathiris
+    [57403740] = {quest=58333, npc=161033, vignette=4009}, -- Shadowmaw
+    [54645045] = {quest=57680, npc=158633, loot={175142, {175140, toy=true}}, vignette=3885}, -- Gaze of N'Zoth
+    [54694317] = {quest=57675, npc=158597, vignette=3883}, -- High Executor Yothrim
+    [58548282] = {quest=57432, npc=156654, vignette=3894}, -- Shol'thoss the Doomspeaker
     [59203940] = {quest=58206, npc=160623,}, -- Hungering Miasma
     -- [60003940] = {quest=58206, npc=160631,}, -- Hungering Miasma
     [59404940] = {quest=57673, npc=158595,}, -- Thoughtstealer Vos
-    [59807240] = {quest=58330, npc=157593, loot={{174478, pet=2851}}, note="Complete the {quest:57429} event"}, -- Amalgamation of Flesh
-    [66407380] = {quest=57669, npc=158557,}, -- Actiss the Deceiver
+    [59807240] = {quest=58330, npc=157593, loot={{174478, pet=2851}}, vignette={3910, 4108}, note="Complete the {quest:57429:Pyre of the Amalgamated One} event"}, -- Amalgamation of Flesh
+    [66807434] = {quest=57669, npc=158557, vignette=3879}, -- Actiss the Deceiver
     [70407440] = {quest=57433, npc=156655,}, -- Korzaran the Slaughterer
     -- [50208180,50807320] = {quest=57665, npc=158531,}, -- Corrupted Neferset Guard
+    [58847641] = {quest=57590, npc=163306}, -- Spirit Drinker
 }, {
     requires=NZOTH,
 })
@@ -149,18 +150,19 @@ ns.RegisterPoints(1527, {
     [70807460] = {quest=58715, npc=162372, }, -- Spirit of Cyrus the Black
 }, {requires={AMATHET, AQIR, any=true}})
 ns.RegisterPoints(1527, {
-    [60607300] = {quest=58169, npc=160532, requires={NZOTH, AQIR, any=true},}, -- Shoth the Darkened
+    [61297486] = {quest=58169, npc=160532, requires={NZOTH, AQIR, any=true},}, -- Shoth the Darkened
     [58006000] = { -- R'khuzj the Unfathomable
         quest=57430, npc=156299,
         loot_shared=aqirWeapons,
         requires={NZOTH, AQIR, any=true},
+        vignette=3886,
         -- routes={{50205080,56405240,58006000,58406640,57407820}},
     },
 })
 
 -- Any assault
 ns.RegisterPoints(1527, { -- Uldum
-    [32406440] = {quest=56834, npc=155703, loot_shared=aqirWeapons,}, -- Anq'uri the Titanic
+    [32436446] = {quest=56834, npc=155703, loot_shared=aqirWeapons, vignette=4077}, -- Anq'uri the Titanic
     [35001740] = {quest=58681, npc=162196, loot_shared=aqirWeapons,}, -- Obsidian Annihilator
     [73808340] = {quest=57259, npc=157134, loot={{174641, mount=1314}}}, -- Ishak of the Four Winds
     -- [] = {quest=58691, npc=162254,}, -- Corrupted Observer
